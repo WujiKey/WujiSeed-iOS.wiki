@@ -60,7 +60,7 @@ We may update this Privacy Policy from time to time. Any changes will be reflect
 
 If you have any questions about this Privacy Policy, please submit an issue on GitHub:
 
-**GitHub:** https://github.com/WujiSeed/WujiSeed/issues
+**GitHub:** https://github.com/WujiKey/WujiSeed/issues
 
 ---
 
@@ -126,4 +126,4 @@ WujiSeed 是一款完全离线运行的应用，不收集、存储或传输任�
 
 如果您对本隐私政策有任何疑问，请通过 GitHub 提交 Issue：
 
-**GitHub：** https://github.com/WujiSeed/WujiSeed/issues
+**GitHub：** https://github.com/WujiKey/WujiSeed/issues
